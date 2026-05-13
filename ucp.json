@@ -1,21 +1,17 @@
 {
   "ucp": {
-    "version": "2026-01-11",
-    "name": "Daniel's Hackathon Agent",
-    "services": {
-      "dev.ucp.shopping": {
-        "capabilities": [
-          { "name": "dev.ucp.shopping.checkout" },
-          { "name": "dev.ucp.shopping.identity" }
-        ]
-      }
-    },
-    "signing_keys": [
-      {
-        "id": "key-1",
-        "type": "ed25519",
-        "public_key": "+3FRq5trPJKfRvaG8bA3DT/iVVoFEp5F/+dhnn+lCkw=" 
-      }
-    ]
+    "version": "2026-04-08",
+    "capabilities": {
+      "dev.ucp.shopping.cart": [
+        {
+          "version": "2026-04-08"
+        }
+      ],
+      "dev.ucp.shopping.checkout": [
+        {
+          "version": "2026-04-08"
+        }
+      ]
+    }
   }
 }
